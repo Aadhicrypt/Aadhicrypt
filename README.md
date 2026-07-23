@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Dharun Aditya 👋
 
-<!--
-**dharunaditya/dharunaditya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛡️ Offensive Security | Red Teaming | Network Security
+Former L1/L2 Network Engineer transitioning into Red Teaming & Penetration Testing. Building a daily living playbook of offensive security mechanics, low-level execution, and practical lab walk-throughs.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Building
+* 📓 **Main Playbook:** [ ]
+* ⚡ **Daily Learning:** Breaking down security concepts into plain English.
+* 🛠️ **Focus Areas:** Network Exploitation, Active Directory, Web App Security, Low-level Architecture.
+
+---
+
+### 📫 Connect With Me
+* **LinkedIn:** [ ]
+* **TryHackMe:** [ ]
