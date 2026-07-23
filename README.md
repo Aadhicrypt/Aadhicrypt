@@ -6,7 +6,7 @@ Former L1/L2 Network Engineer transitioning into Red Teaming & Penetration Testi
 ---
 
 ### 🚀 What I'm Building
-* 📓 **Main Playbook:** [ ]
+* 📓 **Main Playbook:** [https://github.com/dharunaditya/offensive-sec-playbook]
 * ⚡ **Daily Learning:** Breaking down security concepts into plain English.
 * 🛠️ **Focus Areas:** Network Exploitation, Active Directory, Web App Security, Low-level Architecture.
 
