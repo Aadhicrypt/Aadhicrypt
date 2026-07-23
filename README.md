@@ -13,5 +13,5 @@ Former L1/L2 Network Engineer transitioning into Red Teaming & Penetration Testi
 ---
 
 ### 📫 Connect With Me
-* **LinkedIn:** [ ]
-* **TryHackMe:** [ ]
+* **LinkedIn:** [www.linkedin.com/in/dharunaditya]
+* **TryHackMe:** [https://tryhackme.com/p/Aadhicrypt]
